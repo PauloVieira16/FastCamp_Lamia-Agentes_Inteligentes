@@ -1,2 +1,4 @@
 .env
 .env.*
+__pycache__/
+.adk/git rm --cached -r multi_tool_agent/.env multi_tool_agent/__pycache__ multi_tool_agent/.adk
